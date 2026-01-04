@@ -1,15 +1,16 @@
-package giveanorder;
+package com.ravzakoc.organisations;
 
-import com.ravzakoc.Session;
+import com.ravzakoc.projectoop.Session;
 import orderingtypes.OrderOrganisation;
 
 import java.io.FileWriter;
 import java.io.IOException;
 
+public class Graduation  extends OrderOrganisation {
+    public Graduation(){
 
-public class Kina extends OrderOrganisation {
-    public Kina(){
     }
+
     @Override
     public void accessories() {
 
@@ -59,7 +60,7 @@ public class Kina extends OrderOrganisation {
     public void waiterPreference() {
 
         while (true) {
-            System.out.println("Do you want a waitress? (yes / no )");
+            System.out.println("Do you want a waitress? (True / False )");
             boolean waiterPreference1 =scanner.nextBoolean();
             setName(scanner.nextLine());
 
@@ -103,7 +104,7 @@ public class Kina extends OrderOrganisation {
     public void dj() {
 
         while (true) {
-            System.out.println("Do you want a DJ? (yes / no)");
+            System.out.println("Do you want a DJ? (True / False )");
             boolean dj1=scanner.nextBoolean();
 
 
@@ -154,10 +155,10 @@ public class Kina extends OrderOrganisation {
 
     public void writeToFile() {
         try {
-            FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/order_organisations.txt", true);
+            FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_organisations.txt", true);
 
             fw.write( "Email:" + Session.activeEmail +
-                    "Kina | Colour: " + getColour() +
+                    "Graduation  | Colour: " + getColour() +
                     " | The Number Of People Coming: " + getNumberOfPeople() +
                     " | Waitress: " + (getWaiterPreference()
                     ? "Wanted (" + getNumberOfWaiters() + ")" : "Not Wanted") +

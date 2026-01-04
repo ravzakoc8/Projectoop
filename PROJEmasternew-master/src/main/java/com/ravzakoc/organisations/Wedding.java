@@ -1,6 +1,6 @@
-package giveanorder;
+package com.ravzakoc.organisations;
 
-import com.ravzakoc.Session;
+import com.ravzakoc.projectoop.Session;
 import orderingtypes.OrderOrganisation;
 
 import java.io.FileWriter;
@@ -154,7 +154,7 @@ public class Wedding extends OrderOrganisation {
 
  public void writeToFile() {
   try {
-   FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/order_organisations.txt", true);
+   FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_organisations.txt", true);
 
    fw.write( "Email:" + Session.activeEmail +
            "Wedding | Colour: " + getColour() +

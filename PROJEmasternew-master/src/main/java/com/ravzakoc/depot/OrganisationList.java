@@ -1,8 +1,11 @@
-package orderingtypes;
+package com.ravzakoc.depot;
+
+import orderingtypes.OrderOrganisation;
+import orderingtypes.orderingMealAndOrganisation;
 
 import java.util.List;
 
-public class organizasyonListesi {
+public class OrganisationList {
     protected List<OrderOrganisation> organisationList;
     protected List<String> foodList;
     protected List<orderingMealAndOrganisation> foodandorgList;

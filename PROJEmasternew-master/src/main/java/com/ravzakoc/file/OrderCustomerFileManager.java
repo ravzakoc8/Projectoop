@@ -1,12 +1,14 @@
-package com.ravzakoc;
+package com.ravzakoc.file;
+
+import com.ravzakoc.projectoop.OrderRegistration;
 
 import java.io.*;
 
-import static com.ravzakoc.OrderMemory.customer;
+import static com.ravzakoc.projectoop.OrderMemory.customer;
 
 public class OrderCustomerFileManager {
     /*bu classımız içinde müşterilerin dosyadan okuma ve dosyaya yazma işlemlerini tutuyor */
-    private static final String FİLE_PATH = "PROJEmasternew-master/src/main/java/com/ravzakoc/order";
+    private static final String FİLE_PATH = "PROJEmasternew-master/src/main/java/com/ravzakoc/file/order";
 
     // 🔹 PROGRAM AÇILIRKEN ÇAĞRILACAK
     public static void dowloadFromFile() {

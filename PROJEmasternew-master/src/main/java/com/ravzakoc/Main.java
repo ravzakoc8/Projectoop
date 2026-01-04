@@ -1,8 +1,9 @@
 package com.ravzakoc;
 
-import foodtypes.TakeOrder;
-import orderingtypes.OrderDepot;
-import orderingtypes.Order;
+import com.ravzakoc.projectoop.OrderLogin;
+import order_and_takeorder.TakeOrder;
+import com.ravzakoc.depot.OrderDepot;
+import order_and_takeorder.Order;
 
 import java.util.Scanner;
 
@@ -18,24 +19,9 @@ public class Main {
 
         int number = scanner.nextInt();
         if (number == 1) {
-            System.out.println("Your selection has been received as placing an order.");
-            System.out.println("If you are not registered, please sign up on the registration screen. If you already have an account, please go to the login screen.");
-            System.out.println("1-Register Screen");
-            System.out.println("2-Login Screen");
-            int register = scanner.nextInt();
-            if (register == 1) {
-                OrderRegistration register1 = new OrderRegistration();
-                register1.register();
-
-            } else if (register == 2) {
-                LoginScreen loginScreen = new LoginScreen();
-               OrderCustomerFileManager.dowloadFromFile(); // 🔥 ESKİ KAYITLAR GELİR
-                loginScreen.login();
-
-            } else {
-                System.out.println("invalid login");
-                return;
-            }
+            //eğer sipariş vermek isterse giriş veya kayıt için bu classa yönlendirilir
+           OrderLogin orderLogin= new OrderLogin();
+           orderLogin.Orderlogin();
 
 
             Order sv = new Order();

@@ -1,6 +1,6 @@
 package foodtypes;
 
-import com.ravzakoc.Session;
+import com.ravzakoc.projectoop.Session;
 import orderingtypes.OrderingFood;
 
 import java.io.FileWriter;
@@ -17,12 +17,12 @@ public VegetarianFood(){
     @Override
     public void foodName() {
 
-        System.out.println("Choose your food type ( vegan burger / rice  / sarma / ıspanak / soup):");
+        System.out.println("Choose your food type ( cauliflower / rice  / sarma / spinach / soup):");
         String food1 = scanner.nextLine().toLowerCase().trim();
         while (true) {
-            if (food1.equals("pırasa") || food1.equals(" karnabahar ") ||
-                    food1.equals("sarma") || food1.equals("makarna salatası") ||
-                    food1.equals("çorba")) {
+            if (food1.equals("cauliflower") || food1.equals("rice") ||
+                    food1.equals("sarma") || food1.equals("spinach") ||
+                    food1.equals("soup")) {
 
                 setFood(food1);
                 System.out.println("Your choice is been made.");
@@ -146,7 +146,7 @@ public VegetarianFood(){
 
 
         try {
-            FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/order_food.txt", true);
+            FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_food.txt", true);
             fw.write(
                     " Email: " + Session.activeEmail +
                             " Vegeterian Food | " +

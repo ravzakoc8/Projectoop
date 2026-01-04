@@ -1,13 +1,11 @@
 package orderingtypes;
 
-import com.ravzakoc.Session;
+import com.ravzakoc.organisations.*;
+import com.ravzakoc.projectoop.Session;
+import com.ravzakoc.depot.OrderDepot;
 import foodtypes.NormalFood;
 import foodtypes.VeganFood;
 import foodtypes.VegetarianFood;
-import giveanorder.Birthday;
-import giveanorder.ConceptParty;
-import giveanorder.Kina;
-import giveanorder.Wedding;
 
 import java.io.FileWriter;
 import java.io.IOException;
@@ -33,7 +31,7 @@ Scanner scanner = new Scanner(System.in);
        System.out.println("\n--- SECTION 1: ORGANIZATION SELECTION ---");
 // Organizasyon Kodlarını Kopyaladık
        System.out.println("Please select the type of organization you want.");
-       System.out.println("1- Birthday\n 2- Consept Party\n 3- Wedding \n 4- Kina ");
+       System.out.println("1- Birthday\n 2- Consept Party\n 3- Wedding \n 4- Kina \n 5- Graduation ");
        System.out.println("Please enter the number of your choice:");
        int organisationtype = scanner.nextInt();
 
@@ -43,6 +41,7 @@ Scanner scanner = new Scanner(System.in);
        if (organisationtype == 2) orderOrganisation = new ConceptParty();
        if (organisationtype == 3) orderOrganisation = new Wedding();
        if (organisationtype == 4) orderOrganisation = new Kina();
+       if (organisationtype == 5) orderOrganisation = new Graduation();
 
        if (orderOrganisation != null) {
            orderOrganisation.accessories();
@@ -90,12 +89,12 @@ Scanner scanner = new Scanner(System.in);
 
         try {
             FileWriter fw = new FileWriter(
-                    "PROJEmasternew-master/src/main/java/com/ravzakoc/order_foodAndOrganisation", true);
+                    "PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_foodAndOrganisation", true);
 
             fw.write(" Email: " + Session.activeEmail +
                     " MİXED MENU | "+
                                // --- ORGANİZASYON ---
-                            "Organisation: BİRTHDAY" +
+                            "Organisation:" +
                             " | Name: " + org.getName() +
                             "  Colour: " + org.getColour() +
                             " | The Number Of People Coming: " + org.getNumberOfPeople() +
@@ -106,7 +105,7 @@ Scanner scanner = new Scanner(System.in);
                             " || " +
 
                             // --- YEMEK ---
-                            "Food: NORMAL FOOD" +
+                            "Food: " +
                                     "Food: " + food.getFood() +
                                     " | Number of people: " + food.getNumberOfPeople() +
                                     " | Beverage: " + (food.getBeveragePreference() ? food.getDrink() : "Not choosen") +

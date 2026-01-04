@@ -1,6 +1,6 @@
 package foodtypes;
 
-import com.ravzakoc.Session;
+import com.ravzakoc.projectoop.Session;
 import orderingtypes.OrderingFood;
 
 import java.io.FileWriter;
@@ -17,10 +17,10 @@ public NormalFood(){
     @Override
     public void foodName() {
 
-        System.out.println("Choose your food type ( keskek / chichken and rice  / sarma / kebab / soup):");
+        System.out.println("Choose your food type ( keskek / chicken and rice  / sarma / kebab / soup):");
         String food1 = scanner.nextLine().toLowerCase();
         while (true) {
-            if (food1.equals("keskek") || food1.equals("chichken and rice") ||
+            if (food1.equals("keskek") || food1.equals("chicken and rice") ||
                     food1.equals("sarma") || food1.equals("kebab") ||
                     food1.equals("soup")) {
 
@@ -146,7 +146,7 @@ public NormalFood(){
 
 
             try {
-                FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/order_food.txt", true);
+                FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_food.txt", true);
                 fw.write(
                         " Email: " + Session.activeEmail +
                                 " Normal Food | " +

@@ -1,6 +1,6 @@
-package com.ravzakoc;
+package com.ravzakoc.projectoop;
 
-import orderingtypes.Order;
+import order_and_takeorder.Order;
 
 import java.util.Scanner;
 

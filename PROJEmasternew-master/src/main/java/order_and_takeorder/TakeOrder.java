@@ -1,7 +1,11 @@
-package foodtypes;
+package order_and_takeorder;
 
-import com.ravzakoc.*;
-import orderingtypes.OrderDepot;
+import com.ravzakoc.file.OrderProviderFileManager;
+import com.ravzakoc.file.OrganisationCompanyFileManager;
+import com.ravzakoc.depot.OrderDepot;
+import com.ravzakoc.projectoop.LoginScreen;
+import com.ravzakoc.projectoop.OrganisationCompanyRegister;
+import com.ravzakoc.projectoop.TakeOrderRegister;
 
 
 import java.io.*;
@@ -42,7 +46,7 @@ public class TakeOrder {
                 List<String> rows = new ArrayList<>();
 
                 try (BufferedReader br = new BufferedReader(
-                        new FileReader("PROJEmasternew-master/src/main/java/com/ravzakoc/order_organisations.txt"))) {
+                        new FileReader("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_organisations.txt"))) {
 
 
 
@@ -65,7 +69,7 @@ public class TakeOrder {
                         remainingOnes.add(s);
                     }
                 }
-                try (FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/order_organisations.txt", false)) {
+                try (FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_organisations.txt", false)) {
                     for (String s : remainingOnes) {
                         fw.write(s + "\n");
                     }
@@ -84,7 +88,7 @@ public class TakeOrder {
                 List<String> rows = new ArrayList<>();
 
                 try (BufferedReader br = new BufferedReader(
-                        new FileReader("PROJEmasternew-master/src/main/java/com/ravzakoc/order_organisations.txt"))) {
+                        new FileReader("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_organisations.txt"))) {
 
 
 
@@ -107,7 +111,7 @@ public class TakeOrder {
                         remainingOnes.add(s);
                     }
                 }
-                try (FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/order_organisations.txt", false)) {
+                try (FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_organisations.txt", false)) {
                     for (String s : remainingOnes) {
                         fw.write(s + "\n");
                     }
@@ -136,7 +140,7 @@ public class TakeOrder {
                 List<String> rows = new ArrayList<>();
 
                 try (BufferedReader br = new BufferedReader(
-                        new FileReader("PROJEmasternew-master/src/main/java/com/ravzakoc/order_food.txt"))) {
+                        new FileReader("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_food.txt"))) {
 
 
 
@@ -159,7 +163,7 @@ public class TakeOrder {
                         remainingOnes.add(s);
                     }
                 }
-                try (FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/order_food.txt", false)) {
+                try (FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_food.txt", false)) {
                     for (String s : remainingOnes) {
                         fw.write(s + "\n");
                     }
@@ -177,7 +181,7 @@ public class TakeOrder {
                 List<String> rows = new ArrayList<>();
 
                 try (BufferedReader br = new BufferedReader(
-                        new FileReader("PROJEmasternew-master/src/main/java/com/ravzakoc/order_food.txt"))) {
+                        new FileReader("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_food.txt"))) {
 
 
 
@@ -200,7 +204,7 @@ public class TakeOrder {
                         remainingOnes.add(s);
                     }
                 }
-                try (FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/order_food.txt", false)) {
+                try (FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_food.txt", false)) {
                     for (String s : remainingOnes) {
                         fw.write(s + "\n");
                     }
@@ -227,7 +231,7 @@ public class TakeOrder {
                 List<String> rows = new ArrayList<>();
 
                 try (BufferedReader br = new BufferedReader(
-                        new FileReader("PROJEmasternew-master/src/main/java/com/ravzakoc/order_foodAndOrganisation"))) {
+                        new FileReader("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_foodAndOrganisation"))) {
 
 
 
@@ -250,7 +254,7 @@ public class TakeOrder {
                         remainingOnes.add(s);
                     }
                 }
-                try (FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/order_foodAndOrganisation", false)) {
+                try (FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_foodAndOrganisation", false)) {
                     for (String s : remainingOnes) {
                         fw.write(s + "\n");
                     }
@@ -267,7 +271,7 @@ public class TakeOrder {
                 List<String> rows = new ArrayList<>();
 
                 try (BufferedReader br = new BufferedReader(
-                        new FileReader("PROJEmasternew-master/src/main/java/com/ravzakoc/order_foodAndOrganisation"))) {
+                        new FileReader("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_foodAndOrganisation"))) {
 
 
 
@@ -290,7 +294,7 @@ public class TakeOrder {
                         remainingOnes.add(s);
                     }
                 }
-                try (FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/order_foodAndOrganisation", false)) {
+                try (FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_foodAndOrganisation", false)) {
                     for (String s : remainingOnes) {
                         fw.write(s + "\n");
                     }

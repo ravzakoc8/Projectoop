@@ -1,3 +1,4 @@
 Email: koc@.Normal Yemek | Yemek: keşkek | Kisi Sayisi: 23 | Icecek: kola | Tatli: cake
  Email: k@. Normal Yemek | Yemek: sarma | Kisi Sayisi: 34 | Icecek: meyve suyu | Tatli: tiramisu
  Email: k@. Normal Yemek | Yemek: sarma | Kisi Sayisi: 98 | Icecek: gazoz | Tatli: creampuff
+ Email: k@. Vegeterian Food | Food: rice | Number of people: 23 | Beverage: sprite | Dessert: cake

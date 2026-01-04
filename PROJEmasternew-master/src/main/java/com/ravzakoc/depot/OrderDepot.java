@@ -1,8 +1,10 @@
-package orderingtypes;
+package com.ravzakoc.depot;
+
+import orderingtypes.OrderOrganisation;
 
 import java.util.ArrayList;
 
-public class OrderDepot extends organizasyonListesi {
+public class OrderDepot extends OrganisationList {
 
     public OrderDepot() {
         this.organisationList = new ArrayList<>();
@@ -38,7 +40,7 @@ public class OrderDepot extends organizasyonListesi {
         if (foodandorgList.isEmpty()) {
             System.out.println("There are currently no organization or food orders");
         } else {
-            for (orderingMealAndOrganisation orderingMealAndOrganisation : foodandorgList) {
+            for (orderingtypes.orderingMealAndOrganisation orderingMealAndOrganisation : foodandorgList) {
                 // Burada nesneyi yazdırmalısınız
                 System.out.println("- " + orderingMealAndOrganisation.toString());
             }

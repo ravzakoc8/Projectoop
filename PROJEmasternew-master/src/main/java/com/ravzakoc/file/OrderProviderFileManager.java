@@ -1,11 +1,13 @@
-package com.ravzakoc;
+package com.ravzakoc.file;
+
+import com.ravzakoc.projectoop.TakeOrderRegister;
 
 import java.io.*;
 
-import static com.ravzakoc.TakeOrderMemory.organisations;
+import static com.ravzakoc.projectoop.TakeOrderMemory.organisations;
 
 public class OrderProviderFileManager {
-    private static final String FİLE_PATH = "PROJEmasternew-master/src/main/java/com/ravzakoc/take_order.txt";
+    private static final String FİLE_PATH = "PROJEmasternew-master/src/main/java/com/ravzakoc/file/take_order.txt";
 
     // 📥 DOSYADAN OKUMA
     public static void dowloadFromFile() {

@@ -1,12 +1,13 @@
-package orderingtypes;
+package order_and_takeorder;
 
+import com.ravzakoc.depot.OrderDepot;
+import com.ravzakoc.organisations.*;
 import foodtypes.NormalFood;
 import foodtypes.VeganFood;
 import foodtypes.VegetarianFood;
-import giveanorder.Birthday;
-import giveanorder.ConceptParty;
-import giveanorder.Kina;
-import giveanorder.Wedding;
+import orderingtypes.OrderOrganisation;
+import orderingtypes.OrderingFood;
+import orderingtypes.orderingMealAndOrganisation;
 
 import java.util.Scanner;
 
@@ -29,16 +30,18 @@ public class Order {
             scanner.nextLine();
             System.out.println("Your choice is been made as wanting an organisation.");
 
-            System.out.println("Vermek istediğiniz organisation türünü seçiniz.");
+            System.out.println("Please choose your organisation type.");
             System.out.println("1- Birthday");
             System.out.println("2- Concept Party");
             System.out.println("3- Wedding");
             System.out.println("4-Kina");
+            System.out.println("5-Graduation");
 
             int orgType = scanner.nextInt();
 
             //  Polimorfik Referansı Oluştur
             OrderOrganisation organisation = null;
+            // burda poly amacına uygun kullanılmıştır organizasyon değişkeni ile tüm classlara erişim sağlanır
 
 
             if (orgType == 1) {
@@ -49,6 +52,8 @@ public class Order {
                 organisation = new Wedding();
             } else if (orgType == 4) {
                 organisation = new Kina();
+            } else if (orgType == 5) {
+                organisation = new Graduation();
             } else {
                 System.out.println("Invalid organisation choice.");
                 return;
