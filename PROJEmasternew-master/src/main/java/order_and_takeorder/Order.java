@@ -7,7 +7,7 @@ import foodtypes.VeganFood;
 import foodtypes.VegetarianFood;
 import orderingtypes.OrderOrganisation;
 import orderingtypes.OrderingFood;
-import orderingtypes.orderingMealAndOrganisation;
+import orderingtypes.OrderingMealAndOrganisation;
 
 import java.util.Scanner;
 
@@ -97,8 +97,8 @@ public class Order {
         }
         else if (orderType == 3) {
             OrderDepot depot = new OrderDepot();
-            orderingMealAndOrganisation order =
-                    new orderingMealAndOrganisation(depot);
+            OrderingMealAndOrganisation order =
+                    new OrderingMealAndOrganisation(depot);
 
             order.order();
             order.register();

@@ -1,6 +1,7 @@
 package com.ravzakoc.depot;
 
 import orderingtypes.OrderOrganisation;
+import orderingtypes.OrderingMealAndOrganisation;
 
 import java.util.ArrayList;
 
@@ -40,7 +41,7 @@ public class OrderDepot extends OrganisationList {
         if (foodandorgList.isEmpty()) {
             System.out.println("There are currently no organization or food orders");
         } else {
-            for (orderingtypes.orderingMealAndOrganisation orderingMealAndOrganisation : foodandorgList) {
+            for (OrderingMealAndOrganisation orderingMealAndOrganisation : foodandorgList) {
                 // Burada nesneyi yazdırmalısınız
                 System.out.println("- " + orderingMealAndOrganisation.toString());
             }

@@ -11,17 +11,17 @@ import java.io.FileWriter;
 import java.io.IOException;
 import java.util.Scanner;
 
-public class orderingMealAndOrganisation {
+public class OrderingMealAndOrganisation {
 Scanner scanner = new Scanner(System.in);
     private OrderDepot depot;
 
     private OrderOrganisation selectedOrganization;
     private OrderingFood selectedFood;
 
-    public orderingMealAndOrganisation(){
+    public OrderingMealAndOrganisation(){
 // empty constructor
     }
-    public orderingMealAndOrganisation(OrderDepot orderDepot) {
+    public OrderingMealAndOrganisation(OrderDepot orderDepot) {
         this.depot = orderDepot;
         this.scanner = new Scanner(System.in);
     }

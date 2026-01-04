@@ -1,14 +1,15 @@
 package com.ravzakoc.depot;
 
 import orderingtypes.OrderOrganisation;
-import orderingtypes.orderingMealAndOrganisation;
+import orderingtypes.OrderingMealAndOrganisation;
 
 import java.util.List;
+// generic ve liste kullanımı
 
 public class OrganisationList {
     protected List<OrderOrganisation> organisationList;
     protected List<String> foodList;
-    protected List<orderingMealAndOrganisation> foodandorgList;
+    protected List<OrderingMealAndOrganisation> foodandorgList;
 
 
     public void addOrganisation(OrderOrganisation org) {
@@ -28,12 +29,12 @@ public class OrganisationList {
         return foodList;
     }
 
-    public void foodAndOrg(orderingMealAndOrganisation mealAndOrganisation){
+    public void foodAndOrg(OrderingMealAndOrganisation mealAndOrganisation){
         foodandorgList.add(mealAndOrganisation);
 
     }
 
-    public List< orderingMealAndOrganisation> getFoodandorgList(){
+    public List<OrderingMealAndOrganisation> getFoodandorgList(){
         return foodandorgList;
     }
 
