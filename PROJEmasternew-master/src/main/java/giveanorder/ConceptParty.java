@@ -67,7 +67,7 @@ public class ConceptParty extends OrderOrganisation {
 
 
                 while (true) {
-                    System.out.print("Enter the number of waitress: ");
+                    System.out.print(" Enter the number of waitress: ");
                     try {
                         int numberOfWaiters1 = Integer.parseInt(scanner.nextLine());
 
