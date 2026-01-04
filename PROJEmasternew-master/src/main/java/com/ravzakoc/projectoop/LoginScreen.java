@@ -17,41 +17,40 @@ public class LoginScreen {
             System.out.print("Password: ");
             String password = sc.nextLine();
 
-            boolean loginSuccessful = false;
 
-            // 1️⃣ MÜŞTERİ (Sipariş Veren)
-            for (OrderRegistration sv : OrderMemory.customer) {
+
+            // MÜŞTERİ (Sipariş Veren)
+            for (OrderRegistration sv : OrderMemory.customer) { // for-each
                 if (sv.getEmail().equals(email) && sv.getPassword().equals(password)) {
                     System.out.println("Customer login successful");
-                    loginSuccessful = true;
+
                     Session.activeEmail = sv.getEmail();
                     return;
                 }
 
             }
 
-            // 2️⃣ SİPARİŞ ALAN (Organizasyon Alan Kişi)
+            // SİPARİŞ ALAN (Organizasyon Alan Kişi)
             for (TakeOrderRegister sa : TakeOrderMemory.organisations) {
                 if (sa.getEmail().equals(email) && sa.getPassword().equals(password)) {
                     System.out.println("Order taker login successful");
-                    loginSuccessful = true;
                     Session.activeEmail = sa.getEmail();
                     return;
                 }
 
             }
 
-            // 3️⃣ ORGANİZASYON ŞİRKETİ
+            // ORGANİZASYON ŞİRKETİ
             for (OrganisationCompanyRegister os : OrganisationCompanyMemory.company) {
                 if (os.getCompanyEmail().equals(email) && os.getPassword().equals(password)) {
                     System.out.println("Organization login successful");
-                    loginSuccessful = true;
+
                     Session.activeEmail = os.getCompanyEmail();
                     return;
                 }
             }
 
-break;
+
 
         }
     }

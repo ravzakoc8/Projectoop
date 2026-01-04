@@ -47,7 +47,7 @@ public VegetarianFood(){
                     continue; // döngünün başına dön
                 }
                 setNumberOfPeople(numberOfPeople1);
-                break; // ✅ doğru giriş → döngüden çık
+                break; // doğru giriş → döngüden çık
 
             } catch (Exception e) {
                 System.out.println("You wrote something other than number.Write it again.");
@@ -67,7 +67,7 @@ public VegetarianFood(){
                 System.out.println("Do you want to drink something? Choose true or false");
                 boolean BeveragePreference = scanner.nextBoolean();
                 setBeveragePreference(BeveragePreference);
-                scanner.nextLine(); // ⭐ TEMİZLEME
+                scanner.nextLine();
 
                 if (BeveragePreference) {
                     while (true) {
@@ -77,7 +77,7 @@ public VegetarianFood(){
                         if (drink1.equals("cola") || drink1.equals("fanta") ||
                                 drink1.equals("orange juice") || drink1.equals("sprite") ||
                                 drink1.equals("lemonade")) {
-                            setDrink(drink1);   // ✅ burada olmalı
+                            setDrink(drink1);
                             System.out.println("Your choice is been made.");
                             break;
                             // drink1 döngüsünden çık
@@ -108,7 +108,7 @@ public VegetarianFood(){
                 System.out.println("Do you want dessert .Please write true or false:");
                 boolean dessertPreference = scanner.nextBoolean();
                 setDessertPreference(dessertPreference);
-                scanner.nextLine(); // ⭐ TEMİZLEME
+                scanner.nextLine();
 
                 if (dessertPreference) {
                     while (true) {

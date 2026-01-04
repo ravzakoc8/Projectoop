@@ -21,7 +21,7 @@ public class OrderLogin {
 
     } else if (register == 2) {
         LoginScreen loginScreen = new LoginScreen();
-        OrderCustomerFileManager.dowloadFromFile(); // 🔥 ESKİ KAYITLAR GELİR
+        OrderCustomerFileManager.dowloadFromFile();
         loginScreen.login();
 
     } else {

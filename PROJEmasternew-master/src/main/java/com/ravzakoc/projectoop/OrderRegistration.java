@@ -20,7 +20,7 @@ public class OrderRegistration implements RegisterScreen {
                 && email.contains("@")
                 && email.contains(".")
                 && !email.matches("\\d+")){
-            this.email = email; // ✅ SADECE GEÇERLİYSE SET
+            this.email = email; // SADECE GEÇERLİYSE SET
         } else {
             System.out.println("Invalid email! (Must be at least 3 characters long and contain ‘@’ and ‘.’)");
             this.email = null;
@@ -33,7 +33,7 @@ public class OrderRegistration implements RegisterScreen {
 
     public void setPassword(String password){
         if (password.length() >= 3 && !password.matches("\\d+")) {
-            this.password = password; // ✅
+            this.password = password;
         } else {
             System.out.println("Invalid password! (Must be at least 3 characters long)");
             this.password = null;
@@ -47,7 +47,7 @@ public class OrderRegistration implements RegisterScreen {
     public void setTc(long tc) {
         int tcDigitCount = String.valueOf(tc).length();
         if (tcDigitCount == 11 ) {
-            this.tc = tc; // ✅
+            this.tc = tc;
         } else {
             System.out.println("Invalid Turkish ID number! (Must be 11 digits long)");
             this.tc = null;
@@ -60,7 +60,7 @@ public class OrderRegistration implements RegisterScreen {
 
     public void setaddress (String address){
         if (address.length() >= 3 && !address.matches("\\d+")) {
-            this.address = address; // ✅
+            this.address = address;
         } else {
             System.out.println("Invalid address!");
             this.address = null;
@@ -90,7 +90,7 @@ public class OrderRegistration implements RegisterScreen {
             System.out.print("Enter Turkish ID number: ");
             if (scanner.hasNextLong()) {
                 setTc(scanner.nextLong());
-                scanner.nextLine(); // 🔥 BUFFER TEMİZLEME
+                scanner.nextLine(); //  BUFFER TEMİZLEME
                 if (tc != null) break;
             } else {
                 System.out.println("Please enter numbers only");
@@ -105,9 +105,9 @@ public class OrderRegistration implements RegisterScreen {
             if (address != null) break;
         }
 
+        // o an içinde bulunduğu kayıt objesi
         OrderMemory.customer.add(this);
-        OrderMemory.customer.add(this);
-        OrderCustomerFileManager.saveToFile(this); // 🔥 EKLENDİ
+        OrderCustomerFileManager.saveToFile(this);
         System.out.println("Registration successful. Redirecting to the login screen...");
         LoginScreen.login();
 

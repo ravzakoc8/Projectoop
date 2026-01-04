@@ -10,6 +10,7 @@ public class OrderDepot extends OrganisationList {
     public OrderDepot() {
         this.organisationList = new ArrayList<>();
         this.foodList = new ArrayList<>();
+        this.foodandorgList=new ArrayList<>();
     }
 
     // SiparisDeposu.java dosyasının içi

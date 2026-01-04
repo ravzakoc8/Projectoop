@@ -34,7 +34,7 @@ public class Main {
 
             TakeOrder isTakingOrders = new TakeOrder(depot);
 
-            isTakingOrders.ShowMenu();          // 👈 MENÜ BURADA
+            isTakingOrders.ShowMenu();
             int select = scanner.nextInt();
             isTakingOrders.takeOrder1(select);
 

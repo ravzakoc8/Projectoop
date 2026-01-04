@@ -1,4 +1,4 @@
-package com.ravzakoc.organisations;
+package organisations;
 
 import com.ravzakoc.projectoop.Session;
 import orderingtypes.OrderOrganisation;
@@ -6,11 +6,10 @@ import orderingtypes.OrderOrganisation;
 import java.io.FileWriter;
 import java.io.IOException;
 
-public class Graduation  extends OrderOrganisation {
-    public Graduation(){
 
+public class ConceptParty extends OrderOrganisation {
+    public ConceptParty(){
     }
-
     @Override
     public void accessories() {
 
@@ -26,7 +25,7 @@ public class Graduation  extends OrderOrganisation {
                     colour1.equals("pink")) {
 
                 setColour(colour1);
-                break; // ✅ doğru colour → döngüden çık
+                break; //  doğru colour → döngüden çık
             } else {
                 System.out.println("Wrong colour ! Choose another colour.");
             }
@@ -47,11 +46,11 @@ public class Graduation  extends OrderOrganisation {
                 }
                 setNumberOfPeople(numberofpeople1);
 
-                break; // ✅ doğru giriş → döngüden çık
+                break; // doğru giriş → döngüden çık
 
             } catch (Exception e) {
                 System.out.println("You entered something different from number please enter a number");
-                scanner.nextLine(); // ❗ hatalı input'u temizle
+                scanner.nextLine();
             }
         }
     }
@@ -60,7 +59,7 @@ public class Graduation  extends OrderOrganisation {
     public void waiterPreference() {
 
         while (true) {
-            System.out.println("Do you want a waitress? (True / False )");
+            System.out.println("Do you want a waitress? (yes / no )");
             boolean waiterPreference1 =scanner.nextBoolean();
             setName(scanner.nextLine());
 
@@ -68,7 +67,7 @@ public class Graduation  extends OrderOrganisation {
 
 
                 while (true) {
-                    System.out.print("Enter the number of waitress: ");
+                    System.out.print(" Enter the number of waitress: ");
                     try {
                         int numberOfWaiters1 = Integer.parseInt(scanner.nextLine());
 
@@ -104,7 +103,7 @@ public class Graduation  extends OrderOrganisation {
     public void dj() {
 
         while (true) {
-            System.out.println("Do you want a DJ? (True / False )");
+            System.out.println("Do you want a DJ? (yes / no)");
             boolean dj1=scanner.nextBoolean();
 
 
@@ -151,14 +150,14 @@ public class Graduation  extends OrderOrganisation {
     }
     public void registration(){
         writeToFile();
-        System.out.println("Your choices are being made.Please standby.");}
+        System.out.println("Your choices are written in the file");}
 
     public void writeToFile() {
         try {
             FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_organisations.txt", true);
 
             fw.write( "Email:" + Session.activeEmail +
-                    "Graduation  | Colour: " + getColour() +
+                    "ConceptParty | Colour: " + getColour() +
                     " | The Number Of People Coming: " + getNumberOfPeople() +
                     " | Waitress: " + (getWaiterPreference()
                     ? "Wanted (" + getNumberOfWaiters() + ")" : "Not Wanted") +

@@ -39,7 +39,7 @@ public class TakeOrder {
             int screenChoice = scanner.nextInt();
             if (screenChoice == 1) {
 
-                OrganisationCompanyFileManager.dowloadFromFile(); // ⭐ BUNU EKLE
+                OrganisationCompanyFileManager.dowloadFromFile();
                 LoginScreen.login();
 
 
@@ -49,11 +49,11 @@ public class TakeOrder {
                         new FileReader("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_organisations.txt"))) {
 
 
-
+                   // tek tek file içinde bulunan bütün satırları yazar
                     String row;
                     while ((row = br.readLine()) != null) {
                         System.out.println(row);
-                        rows.add(row); // ⭐ BURASI ÖNEMLİ
+                        rows.add(row);
                     }
 
                 } catch (IOException e) {
@@ -62,14 +62,21 @@ public class TakeOrder {
                 scanner.nextLine(); // buffer temizle
                 System.out.print("Please write the email you want to erase your order from: ");
                 String emailToErase = scanner.nextLine();
+
+                //silme işlemine katılmayanların tutulması için oluşturulan liste
                 List<String> remainingOnes = new ArrayList<>();
 
+                /*burda silme işlemi yapılmıyor eger kullanıcının girdiği e mail bakılan satırda
+                yoksa yeni listeye ekleniyor o e mail görüldüğünde o bu listeye eklenmiyor ve yok oluyor mantık bu */
                 for (String s : rows) {
                     if (!s.contains("Email: " + emailToErase)) {
                         remainingOnes.add(s);
                     }
                 }
+
                 try (FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_organisations.txt", false)) {
+
+                    //oluşturulan listeyi tekrar güncelleyerek( append : false) yeniden yazma
                     for (String s : remainingOnes) {
                         fw.write(s + "\n");
                     }
@@ -95,7 +102,7 @@ public class TakeOrder {
                     String row;
                     while ((row = br.readLine()) != null) {
                         System.out.println(row);
-                        rows.add(row); // ⭐ BURASI ÖNEMLİ
+                        rows.add(row);
                     }
 
                 } catch (IOException e) {
@@ -147,7 +154,7 @@ public class TakeOrder {
                     String row;
                     while ((row = br.readLine()) != null) {
                         System.out.println(row);
-                        rows.add(row); // ⭐ BURASI ÖNEMLİ
+                        rows.add(row);
                     }
 
                 } catch (IOException e) {
@@ -175,7 +182,7 @@ public class TakeOrder {
 
 
             } else if (selectscreen == 2) {
-                OrderProviderFileManager.dowloadFromFile(); // 📥 YÜKLE
+                OrderProviderFileManager.dowloadFromFile();
                 LoginScreen.login();
 
                 List<String> rows = new ArrayList<>();
@@ -188,7 +195,7 @@ public class TakeOrder {
                     String row;
                     while ((row = br.readLine()) != null) {
                         System.out.println(row);
-                        rows.add(row); // ⭐ BURASI ÖNEMLİ
+                        rows.add(row);
                     }
 
                 } catch (IOException e) {
@@ -238,7 +245,7 @@ public class TakeOrder {
                     String row;
                     while ((row = br.readLine()) != null) {
                         System.out.println(row);
-                        rows.add(row); // ⭐ BURASI ÖNEMLİ
+                        rows.add(row);
                     }
 
                 } catch (IOException e) {
@@ -278,7 +285,7 @@ public class TakeOrder {
                     String row;
                     while ((row = br.readLine()) != null) {
                         System.out.println(row);
-                        rows.add(row); // ⭐ BURASI ÖNEMLİ
+                        rows.add(row);
                     }
 
                 } catch (IOException e) {

@@ -1,6 +1,6 @@
 package orderingtypes;
 
-import com.ravzakoc.organisations.*;
+import organisations.*;
 import com.ravzakoc.projectoop.Session;
 import com.ravzakoc.depot.OrderDepot;
 import foodtypes.NormalFood;

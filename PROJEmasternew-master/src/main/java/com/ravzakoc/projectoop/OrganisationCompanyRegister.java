@@ -131,7 +131,6 @@ public class OrganisationCompanyRegister implements RegisterScreen {
         System.out.println("Enter the tax number (must be 10 characters):");
         setTaxNumber(scanner.nextLong());
 
-        OrganisationCompanyMemory.company.add(this);
 
         OrganisationCompanyMemory.company.add(this);
         OrganisationCompanyFileManager.saveToFile(); // 💾 KAYDET

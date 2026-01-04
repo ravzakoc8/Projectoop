@@ -1,4 +1,4 @@
-package com.ravzakoc.organisations;
+package organisations;
 
 import com.ravzakoc.projectoop.Session;
 import orderingtypes.OrderOrganisation;
@@ -6,10 +6,11 @@ import orderingtypes.OrderOrganisation;
 import java.io.FileWriter;
 import java.io.IOException;
 
+public class Graduation  extends OrderOrganisation {
+    public Graduation(){
 
-public class Kina extends OrderOrganisation {
-    public Kina(){
     }
+
     @Override
     public void accessories() {
 
@@ -25,7 +26,7 @@ public class Kina extends OrderOrganisation {
                     colour1.equals("pink")) {
 
                 setColour(colour1);
-                break; // ✅ doğru colour → döngüden çık
+                break; // doğru colour → döngüden çık
             } else {
                 System.out.println("Wrong colour ! Choose another colour.");
             }
@@ -46,11 +47,11 @@ public class Kina extends OrderOrganisation {
                 }
                 setNumberOfPeople(numberofpeople1);
 
-                break; // ✅ doğru giriş → döngüden çık
+                break; // doğru giriş → döngüden çık
 
             } catch (Exception e) {
                 System.out.println("You entered something different from number please enter a number");
-                scanner.nextLine(); // ❗ hatalı input'u temizle
+                scanner.nextLine();
             }
         }
     }
@@ -59,7 +60,7 @@ public class Kina extends OrderOrganisation {
     public void waiterPreference() {
 
         while (true) {
-            System.out.println("Do you want a waitress? (yes / no )");
+            System.out.println("Do you want a waitress? (True / False )");
             boolean waiterPreference1 =scanner.nextBoolean();
             setName(scanner.nextLine());
 
@@ -103,7 +104,7 @@ public class Kina extends OrderOrganisation {
     public void dj() {
 
         while (true) {
-            System.out.println("Do you want a DJ? (yes / no)");
+            System.out.println("Do you want a DJ? (True / False )");
             boolean dj1=scanner.nextBoolean();
 
 
@@ -150,14 +151,14 @@ public class Kina extends OrderOrganisation {
     }
     public void registration(){
         writeToFile();
-        System.out.println("Your choices are being made.Please standby.");}
+        System.out.println("Your choices are written in the file");}
 
     public void writeToFile() {
         try {
             FileWriter fw = new FileWriter("PROJEmasternew-master/src/main/java/com/ravzakoc/file/order_organisations.txt", true);
 
             fw.write( "Email:" + Session.activeEmail +
-                    "Kina | Colour: " + getColour() +
+                    "Graduation  | Colour: " + getColour() +
                     " | The Number Of People Coming: " + getNumberOfPeople() +
                     " | Waitress: " + (getWaiterPreference()
                     ? "Wanted (" + getNumberOfWaiters() + ")" : "Not Wanted") +

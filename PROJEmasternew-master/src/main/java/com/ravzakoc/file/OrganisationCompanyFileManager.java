@@ -8,14 +8,14 @@ import static com.ravzakoc.projectoop.OrganisationCompanyMemory.company;
 
 public class OrganisationCompanyFileManager {
 
-    private static final String FİLE_PATH = "PROJEmasternew-master/src/main/java/com/ravzakoc/file/organisation_company.txt";
+    private static final String FILE_PATH = "PROJEmasternew-master/src/main/java/com/ravzakoc/file/organisation_company.txt";
 
-    // 📥 DOSYADAN OKUMA
+    // DOSYADAN OKUMA
     public static void dowloadFromFile() {
 
         company.clear();
 
-        try (BufferedReader br = new BufferedReader(new FileReader(FİLE_PATH))) {
+        try (BufferedReader br = new BufferedReader(new FileReader(FILE_PATH))) {
 
             String row;
             while ((row = br.readLine()) != null) {
@@ -43,10 +43,10 @@ public class OrganisationCompanyFileManager {
         }
     }
 
-    // 💾 DOSYAYA YAZMA
+    //  DOSYAYA YAZMA
     public static void saveToFile() {
 
-        try (BufferedWriter bw = new BufferedWriter(new FileWriter(FİLE_PATH))) {
+        try (BufferedWriter bw = new BufferedWriter(new FileWriter(FILE_PATH))) {
 
             for (OrganisationCompanyRegister os : company) {
                 bw.write(

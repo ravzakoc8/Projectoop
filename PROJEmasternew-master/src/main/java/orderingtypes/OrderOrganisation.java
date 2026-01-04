@@ -64,7 +64,7 @@ public abstract class OrderOrganisation {
     public abstract void choices();
     public abstract void writeToFile();
     public abstract void registration();
-
+// bu class abstract classdır
 
 
 }

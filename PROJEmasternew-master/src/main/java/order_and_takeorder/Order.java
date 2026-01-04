@@ -1,7 +1,7 @@
 package order_and_takeorder;
 
 import com.ravzakoc.depot.OrderDepot;
-import com.ravzakoc.organisations.*;
+import organisations.*;
 import foodtypes.NormalFood;
 import foodtypes.VeganFood;
 import foodtypes.VegetarianFood;
